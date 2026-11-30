@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		esEmqHzs8iRHrMmkiNsaMrlo76E=
+		WwxdC7gLQAeeE0uSMXcg3e1GTSw=
 		</data>
 		<key>Headers/KustomerChat-Swift.h</key>
 		<data>
@@ -18,7 +18,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		7bPCT3KwpN/VykkwMSdX7P6ot98=
+		OK1nuqq0LERoYmRFh1AXKQ19OZ8=
 		</data>
 		<key>Modules/KustomerChat.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -26,15 +26,15 @@
 		</data>
 		<key>Modules/KustomerChat.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		yq6n2YlGINC9snAW2G3FbWiCt+w=
+		88KQPG3OuXE7ev+273AT75ysQHQ=
 		</data>
 		<key>Modules/KustomerChat.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		Xsqqhcr3NoPnfDJ9SmnG+U3n7FE=
+		QFIIm+rK0+BQOJWcMjrGlWFuQI0=
 		</data>
 		<key>Modules/KustomerChat.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		yq6n2YlGINC9snAW2G3FbWiCt+w=
+		88KQPG3OuXE7ev+273AT75ysQHQ=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -1059,7 +1059,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			eTAqNJhPGjpClCRig9dN+Fn/dI6n3I8qQGOqGAq9M4k=
+			h0RaWW+4+RLcSZNCgS6kKPDA+H+c9+TOJAfIlXfzdQQ=
 			</data>
 		</dict>
 		<key>Headers/KustomerChat-Swift.h</key>
@@ -1087,21 +1087,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			lQCAugFiv1xh7Oq0tQwmH4AEu2SRj184579NJOhYNn8=
+			MaXFltU2kcj3cocuXdgl2T0I/B/z441KtQOXImN8YAU=
 			</data>
 		</dict>
 		<key>Modules/KustomerChat.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6rBjbrBspX59UcbZuvYvxrjRdZev5UtgLq3TyVKEB9s=
+			SLaHzUvO/yA/DrAIuzyJyXZJWrP8eQVWOoKAeKy4o5c=
 			</data>
 		</dict>
 		<key>Modules/KustomerChat.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			lQCAugFiv1xh7Oq0tQwmH4AEu2SRj184579NJOhYNn8=
+			MaXFltU2kcj3cocuXdgl2T0I/B/z441KtQOXImN8YAU=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
