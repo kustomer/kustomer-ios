@@ -1261,6 +1261,7 @@ public struct KUSConversation : Swift::CustomStringConvertible, Swift::Codable {
     set
   }
   public var localUuid: Swift::String?
+  public var mergedTo: Swift::String?
   public var custom: [Swift::String : KustomerChat::KUSConversation.KustomerChat::CustomAttributeValue]?
   public enum CustomAttributeValue : Swift::Decodable, Swift::Equatable {
     case string(Swift::String)
