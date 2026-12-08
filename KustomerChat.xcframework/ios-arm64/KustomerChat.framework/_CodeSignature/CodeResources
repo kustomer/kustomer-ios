@@ -6,11 +6,11 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		WwxdC7gLQAeeE0uSMXcg3e1GTSw=
+		LK3fR0XyXj319uvE1/4KUirSty0=
 		</data>
 		<key>Headers/KustomerChat-Swift.h</key>
 		<data>
-		XsBA8exz5IcKZ7ro/+8Q926CLbI=
+		toRWTwihopjoIpEOtF5T4kmpR4o=
 		</data>
 		<key>Headers/KustomerChat.h</key>
 		<data>
@@ -18,7 +18,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		OK1nuqq0LERoYmRFh1AXKQ19OZ8=
+		luMQ0z2HmPS1UwhwG6k3XjgUUZg=
 		</data>
 		<key>Modules/KustomerChat.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -26,15 +26,15 @@
 		</data>
 		<key>Modules/KustomerChat.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		88KQPG3OuXE7ev+273AT75ysQHQ=
+		Eccnxfq3EtiX5Bz2c3gnrgPCdAM=
 		</data>
 		<key>Modules/KustomerChat.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		QFIIm+rK0+BQOJWcMjrGlWFuQI0=
+		TMscCf7Rjri4fakkh4LRDdaOMLI=
 		</data>
 		<key>Modules/KustomerChat.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		88KQPG3OuXE7ev+273AT75ysQHQ=
+		Eccnxfq3EtiX5Bz2c3gnrgPCdAM=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -1059,14 +1059,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			h0RaWW+4+RLcSZNCgS6kKPDA+H+c9+TOJAfIlXfzdQQ=
+			tgKsPOoo9lcYWq7DVc5A6tYhjrLqIRugWahp9J35kiI=
 			</data>
 		</dict>
 		<key>Headers/KustomerChat-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			qBEd/OlavDlIefdUFB6rwLQ5wFKst5taa3hmeKdku3A=
+			RGH12ia0tifohXeJR2bua8LpnVeHlMedtaL4i8UPW7M=
 			</data>
 		</dict>
 		<key>Headers/KustomerChat.h</key>
@@ -1087,21 +1087,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			MaXFltU2kcj3cocuXdgl2T0I/B/z441KtQOXImN8YAU=
+			xkhR/m4xMnl5YCODVHv5kAY4KeoPjpxBGFme4DG5Tp8=
 			</data>
 		</dict>
 		<key>Modules/KustomerChat.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			SLaHzUvO/yA/DrAIuzyJyXZJWrP8eQVWOoKAeKy4o5c=
+			56Fijpuiu0UgzXBgJcvvjMoFcMFQfsh82k5i0d2m7To=
 			</data>
 		</dict>
 		<key>Modules/KustomerChat.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			MaXFltU2kcj3cocuXdgl2T0I/B/z441KtQOXImN8YAU=
+			xkhR/m4xMnl5YCODVHv5kAY4KeoPjpxBGFme4DG5Tp8=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
