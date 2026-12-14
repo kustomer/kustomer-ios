@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name = 'KustomerChat'
-  s.version = '8.3.9'
+  s.version = '27.0.0'
   s.swift_version = '6.0'
   s.cocoapods_version = '>= 1.10.0'
   s.authors = 'Kustomer.com'
