@@ -6,6 +6,7 @@ import AVFoundation
 import CommonCrypto
 import DeveloperToolsSupport
 import Foundation
+import ImageIO
 @_exported import KustomerChat
 import MobileCoreServices
 import OSLog
