@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name = 'KustomerChat'
-  s.version = '27.0.0'
+  s.version = '27.0.1'
   s.swift_version = '6.0'
   s.cocoapods_version = '>= 1.10.0'
   s.authors = 'Kustomer.com'
@@ -15,10 +15,4 @@ Pod::Spec.new do |s|
   s.platform = :ios
   s.ios.deployment_target = '15.0'
   s.vendored_frameworks = 'KustomerChat.xcframework'
-  s.dependency 'JWTDecode', '~> 4.0.0'
-  s.dependency 'Nantes', '~> 0.1.2'
-  s.dependency 'NotificationView', '~> 0.2.5'
-  s.dependency 'PubNubSwift', '~> 10.2.0'
-  s.dependency 'ReachabilitySwift', '~> 5.2.4'
-  s.dependency 'SwiftyJSON', '~> 5.0.2'
 end
