@@ -7,7 +7,7 @@ Regenerate from `KustomerChat.xcodeproj` → **Package Dependencies** / workspac
 | JWTDecode | 4.0.0 | |
 | Nantes | 0.1.2 | |
 | NotificationView | 0.2.5 | |
-| PubNub Swift | 10.2.0 | BlueCryptor, BlueECC, BlueRSA, LoggerAPI, and other PubNub transitives |
+| PubNub Swift | 11.3.0 | BlueCryptor, BlueECC, BlueRSA, LoggerAPI, and other PubNub transitives |
 | Reachability.swift | 5.2.4 | |
 | SwiftyJSON | 5.0.2 | |
 
